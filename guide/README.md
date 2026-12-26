@@ -30,4 +30,4 @@ This means we need:
 Each chapter will focus one feature and learnings from implementing that feature.
 Below is an index:
 
--[Chapter 1: The HTTP Server](./CHAPTER-1-HTTP-SERVER.md)
+- [Chapter 1: The HTTP Server](./CHAPTER-1-HTTP-SERVER.md)
