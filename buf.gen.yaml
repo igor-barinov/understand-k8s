@@ -1,0 +1,17 @@
+# buf.gen.yaml
+# Sourced from https://github.com/connectrpc/connect-rust
+version: v2
+plugins:
+  - local: protoc-gen-buffa
+    out: src/protogen/buffa
+    opt: [views=true, json=true]
+  - local: protoc-gen-buffa-packaging
+    out: src/protogen/buffa
+    strategy: all
+  - local: protoc-gen-connect-rust
+    out: src/protogen/connect
+    opt: [buffa_module=crate::proto]
+  - local: protoc-gen-buffa-packaging
+    out: src/protogen/connect
+    strategy: all
+    opt: [filter=services]

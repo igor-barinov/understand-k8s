@@ -1,0 +1,8 @@
+syntax = "proto3";
+package uk8s.v1;
+
+import "google/protobuf/empty.proto";
+
+service Uk8sService {
+  rpc Ping(google.protobuf.Empty) returns (google.protobuf.Empty);
+}
